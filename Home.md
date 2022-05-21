@@ -110,3 +110,10 @@
 - 추가 사항 - [Add] : 내용
 - 버그 수정 사항 - [Fix] : 내용
 - 파일 삭제 - [Delete] : 내용
+
+<br>
+
+## `📒BACKEND API SPECIFICATION`
+
+
+[[Backend API Specification](https://www.notion.so/Backend-API-Specification-8f68dea2ec554cae89d3fd11249020cd)](https://www.notion.so/Backend-API-Specification-8f68dea2ec554cae89d3fd11249020cd)
